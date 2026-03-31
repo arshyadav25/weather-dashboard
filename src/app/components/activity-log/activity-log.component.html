@@ -1,0 +1,8 @@
+<div class="card p-3 mt-3 shadow">
+  <h5>Logs</h5>
+
+  <div *ngFor="let log of logs" class="d-flex justify-content-between">
+    <span>{{log.action}}</span>
+    <small>{{log.time | date:'shortTime'}}</small>
+  </div>
+</div>

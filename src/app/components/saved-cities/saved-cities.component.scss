@@ -1,0 +1,29 @@
+.weather-card {
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Different colors per card */
+.weather-card:nth-child(2) {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+.weather-card:nth-child(3) {
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+}
+
+.weather-card:nth-child(4) {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+.weather-card:nth-child(5) {
+  background: linear-gradient(135deg, #84fab0, #8fd3f4);
+}

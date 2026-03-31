@@ -1,0 +1,16 @@
+<div class="card p-3 mt-3 shadow">
+  <h5>Saved Cities ({{cities.length}} / 5)</h5>
+
+  <div *ngFor="let city of cities" class="d-flex justify-content-between border-bottom py-2">
+
+    <span>{{city.name}}</span>
+
+    <div>
+      <button class="btn btn-sm btn-primary" (click)="select.emit(city)">View</button>
+      <button class="btn btn-sm btn-secondary" (click)="refresh.emit(city)">Refresh</button>
+      <button class="btn btn-sm btn-success" (click)="compare.emit(city)">⚖️</button>
+      <button class="btn btn-sm btn-danger" (click)="remove.emit(city)">Delete</button>
+    </div>
+
+  </div>
+</div>

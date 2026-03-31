@@ -1,0 +1,31 @@
+/* Custom Background (Dynamic or Gradient) */
+body {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: #fff;
+}
+
+
+app-weather-card, app-saved-cities, app-activity-log {
+  display: block;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  margin-bottom: 1.5rem;
+}
+
+
+.btn-save:hover {
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+
+
+app-activity-log {
+  max-height: 500px;
+  overflow-y: auto;
+}

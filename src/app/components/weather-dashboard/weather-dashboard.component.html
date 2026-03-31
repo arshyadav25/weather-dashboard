@@ -1,0 +1,41 @@
+<nav class="navbar navbar-dark bg-dark sticky-top shadow-sm px-4">
+  <span class="navbar-brand mb-0 h1">🌦 Weather Dash</span>
+  <span class="text-light opacity-75 small">
+    <i class="bi bi-clock me-1"></i> {{ currentTime | date:'shortTime' }}
+  </span>
+</nav>
+
+<div class="container py-4">
+  
+  <div class="row justify-content-center mb-4">
+    <div class="col-md-8 col-lg-6">
+      <app-city-search (citySearch)="onCitySearch($event)"></app-city-search>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <app-weather-card 
+        [weather]="currentWeather"
+        (save)="saveCity()"
+        class="main-weather-display">
+      </app-weather-card>
+      
+      <div class="mt-4">
+        <app-saved-cities 
+          [cities]="savedCities"
+          (remove)="removeCity($event)"
+          (refresh)="refreshCity($event)"
+          (select)="selectCity($event)"
+          (compare)="selectForCompare($event)">
+        </app-saved-cities>
+      </div>
+    </div>
+
+    <div class="col-lg-5">
+      <div class="sticky-top" style="top: 80px;">
+        <app-activity-log [logs]="logs"></app-activity-log>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,10 @@
+<div *ngIf="weather" class="card p-3 shadow mt-3">
+  <h3>{{weather.name}}</h3>
+  <h1>{{weather.temp}}°C</h1>
+  <img [src]="weather.icon" width="80">
+  <p>{{weather.condition}}</p>
+  <p>💧 {{weather.humidity}}%</p>
+  <p>🌬 {{weather.wind}}</p>
+
+  <button class="btn btn-primary" (click)="save.emit()">Save</button>
+</div>
